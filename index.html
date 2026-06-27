@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>opencode config — patchbay</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <span class="brand"><b>opencode</b> · patchbay</span>
+      <span class="hint"
+      >drag blocks onto the board · edit inline · config builds live →</span
+      >
+      <span class="spacer"></span>
+      <button class="tbtn" id="loadStarter">load starter</button>
+      <button class="tbtn danger" id="clearAll">clear board</button>
+    </header>
+  <aside class="palette" id="palette"></aside>
+  <div class="canvaswrap" id="canvaswrap">
+    <div class="canvas" id="canvas">
+      <div class="empty" id="empty">
+        <b>empty board</b>
+        Drag a block from the left, or hit <i>load starter</i>. Each block is
+        one piece of your config. Singletons (model, server…) can only be
+        placed once.
+      </div>
+    </div>
+  </div>
+  <section class="out">
+    <div class="otabs">
+      <div class="otab active" data-tab="opencode">
+        opencode.json <span class="cnt" id="cntMain"></span>
+      </div>
+      <div class="otab" data-tab="tui">
+        tui.json <span class="cnt" id="cntTui"></span>
+      </div>
+    </div>
+    <div class="obar">
+      <span class="path" id="opath">~/.config/opencode/opencode.json</span>
+      <button class="tbtn" id="copyBtn">copy</button>
+      <button class="tbtn" id="dlBtn">download</button>
+    </div>
+  <pre class="code" id="code"></pre>
+</section>
+<div class="toast" id="toast"></div>
+<script type="text/javascript" src="explanations.js"></script>
+<script type="text/javascript" src="script.js"></script>
+</body>
+</html>
